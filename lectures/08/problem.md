@@ -180,9 +180,7 @@ uv run pytest -q
 
 3. run の名前を付けて、ゲートを実行します。続けて `echo $?` で、ゲートの終了コードを表示します
 
-```bash
-uv run --with mlflow==3.18.0 python -m app.gate --name 出典の指示なし
-echo $?
+```bas
 ```
 
 表示の例です。
